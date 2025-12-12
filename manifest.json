@@ -1,0 +1,21 @@
+{
+    "name": "تحدي الرياضيات السريع",
+    "short_name": "رياضيات سريعة",
+    "description": "تطبيق ويب لتعليم الجمع والطرح ضمن نطاق 19 بحد زمني 3 ثوانٍ.",
+    "start_url": "/index.html",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#4CAF50",
+    "icons": [
+        {
+            "src": "icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

@@ -1,0 +1,123 @@
+/* ضبط الخطوط والاتجاه */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+    text-align: right; /* محاذاة النص لليمين للغة العربية */
+    direction: rtl; /* اتجاه الكتابة من اليمين لليسار */
+}
+
+#app-container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 450px;
+}
+
+/* إدارة الشاشات */
+.screen {
+    display: none;
+    text-align: center;
+}
+
+.screen.active {
+    display: block;
+}
+
+h1, h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* الأزرار العامة */
+button {
+    background-color: #4CAF50; /* لون أخضر جذاب */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    margin: 10px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* أزرار خيارات الإجابة */
+.option-button {
+    background-color: #2196F3; /* لون أزرق */
+    margin: 10px 0;
+    font-size: 1.5em;
+    padding: 20px 0;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
+}
+
+.option-button:hover {
+    background-color: #0b7dda;
+}
+
+/* شريط التقدم والمؤقت */
+#progress-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    height: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+#question-counter {
+    padding: 0 10px;
+    font-weight: bold;
+    color: #333;
+    z-index: 2; /* تأكد من ظهور النص فوق الشريط الزمني */
+}
+
+#timer-bar {
+    position: absolute;
+    top: 0;
+    right: 0; /* يبدأ من اليمين في الاتجاه العربي */
+    height: 100%;
+    background-color: #FF9800; /* لون برتقالي للمؤقت */
+    transition: width linear; /* لجعل الحركة سلسة */
+    z-index: 1;
+}
+
+/* نصوص التغذية الراجعة */
+#feedback-message {
+    font-size: 1.2em;
+    margin-top: 15px;
+    font-weight: bold;
+    min-height: 25px; /* للحفاظ على تنسيق الشاشة */
+}
+
+/* ألوان شاشة النتائج */
+#results-screen p {
+    font-size: 1.3em;
+    margin: 15px 0;
+}
+
+/* حالة الاختيار الصحيح والخاطئ (تُضاف عبر JS) */
+.correct {
+    background-color: #4CAF50 !important;
+    color: white;
+}
+
+.incorrect {
+    background-color: #F44336 !important;
+    color: white;
+}

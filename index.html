@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحدي الرياضيات السريع</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4CAF50">
+</head>
+<body>
+
+    <div id="app-container">
+
+        <div id="start-screen" class="screen active">
+            <h1>🚀 تحدي الجمع والطرح السريع</h1>
+            <p>لديك 3 ثوانٍ فقط لكل مسألة. النطاق من 0 إلى 19.</p>
+            <p>الهدف: إنهاء 10 مسائل في أسرع وقت ممكن!</p>
+            <button id="start-button">ابدأ التحدي</button>
+        </div>
+
+        <div id="game-screen" class="screen">
+            <div id="progress-bar">
+                <span id="question-counter">0/10</span>
+                <div id="timer-bar" style="width: 100%;"></div>
+            </div>
+
+            <h2 id="question-text">8 + 5 = ?</h2>
+            
+            <div id="options-container">
+                <button class="option-button" data-value="13">13</button>
+                <button class="option-button" data-value="14">14</button>
+                <button class="option-button" data-value="12">12</button>
+            </div>
+            
+            <p id="feedback-message"></p>
+        </div>
+
+        <div id="results-screen" class="screen">
+            <h2>🥳 تهانينا! </h2>
+            <p id="time-taken-message">لقد أنهيت التحدي في **X ثانية**.</p>
+            <p id="score-summary">أحرزت Y إجابة صحيحة.</p>
+            <button id="restart-button">إبدأ تحديًا جديدًا</button>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
